@@ -1,0 +1,91 @@
+/* AI-bruk: ChatGPT er brukt som støtte (struktur, forslag til kode og feilsøking) i dette prosjektet. */
+
+.app {
+  width: 100%; /* Lar hovedcontaineren bruke full bredde */
+}
+
+.card {
+  width: min(360px, 95vw); /* Setter maks-bredde og tilpasser små skjermer */
+  padding: 1.5rem; /* Setter padding inni kortet */
+  border-radius: 18px; /* Runde hjørner */
+  background: #fff; /* Hvit bakgrunn */
+  color: #111; /* Mørk tekst */
+}
+
+.card h1 {
+  margin: 0 0 1rem 0; /* Fjerner toppmargin og legger til luft under */
+  font-size: 1.6rem; /* Setter mindre overskriftstørrelse */
+}
+
+fieldset {
+  border: 0; /* Fjerner standard ramme */
+  padding: 0; /* Fjerner standard padding */
+  margin: 0 0 0.75rem 0; /* Avstand under feltsettet */
+  display: grid; /* Bruker grid-layout */
+  gap: 0.75rem; /* Avstand mellom elementene */
+}
+
+label {
+  display: grid; /* Plasserer labeltekst over input */
+  gap: 0.35rem; /* Avstand mellom tekst og input */
+}
+
+input {
+  background: #fff; /* Lys bakgrunn */
+  color: #111; /* Mørk tekst */
+  border: 1px solid #ddd; /* Lys ramme */
+  border-radius: 10px; /* Runde hjørner */
+  padding: 0.65rem; /* Padding i input */
+}
+
+.card button {
+  width: 100%; /* Full bredde */
+  background: #111; /* Mørk bakgrunn */
+  color: #fff; /* Lys tekst */
+  border-radius: 10px; /* Runde hjørner */
+  border: 0; /* Ingen border */
+  padding: 0.85rem; /* Padding */
+  text-align: left; /* Venstrestiller teksten */
+}
+
+p[role="alert"] {
+  margin: 0; /* Fjerner standard margin */
+  padding: 0.6rem; /* Padding */
+  border-radius: 10px; /* Runde hjørner */
+  background: #ffe5e5; /* Lys rød bakgrunn */
+}
+
+.list {
+  list-style: none; /* Fjerner bullets */
+  padding: 0; /* Fjerner padding */
+  margin: 0; /* Fjerner margin */
+  display: grid; /* Grid-layout */
+  gap: 0.6rem; /* Avstand mellom listeelementer */
+}
+
+.item {
+  display: grid; /* Grid-layout */
+  grid-template-columns: 1fr auto; /* To kolonner: tekst og antall */
+  align-items: center; /* Vertikal sentrering */
+  gap: 0.75rem; /* Avstand mellom kolonnene */
+}
+
+.check {
+  display: inline-flex; /* Plasserer checkbox og tekst på samme linje */
+  gap: 0.5rem; /* Avstand mellom checkbox og tekst */
+  align-items: center; /* Vertikal sentrering */
+}
+
+.bought {
+  text-decoration: line-through; /* Gjennomstreker tekst */
+  opacity: 0.7; /* Gjør teksten litt svakere */
+}
+
+.qty input {
+  width: 70px; /* Setter fast bredde på antallsfeltet */
+}
+
+.sr-only {
+  position: absolute; /* Tar elementet ut av normal flyt */
+  left: -9999px; /* Flytter elementet ut av synlig område */
+}
